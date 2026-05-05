@@ -1,0 +1,20 @@
+{
+  "name": "chipdev-method",
+  "version": "0.1.0",
+  "description": "Methodology library for chip frontend design — covers performance model, behavior model, RTL, and behavior↔RTL difftest. Eight explicit-command-triggered skills organized by task, not by chapter.",
+  "author": {
+    "name": "curryfromuestc"
+  },
+  "homepage": "https://github.com/curryfromuestc/dev-guide",
+  "repository": "https://github.com/curryfromuestc/dev-guide",
+  "license": "Apache-2.0",
+  "keywords": [
+    "chip-design",
+    "rtl",
+    "cmodel",
+    "simulator",
+    "difftest",
+    "systemverilog",
+    "methodology"
+  ]
+}
